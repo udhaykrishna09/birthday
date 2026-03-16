@@ -131,15 +131,19 @@ Wishing you happiness, success and endless smiles today and always!
 
 </div>
 
-<audio autoplay loop>
-<source src="images/WhatsApp Audio 2026-03-16 at 12.21.03.mpeg">
+<audio id="birthdaySong" loop>
+<source src="images/birthday-song.mp3" type="audio/mpeg">
 </audio>
 
 <script>
 
 function surprise(){
+
 document.getElementById("message").innerHTML =
 "<h2>🎉 Meghana, may all your dreams come true! 🎉</h2>";
+
+document.getElementById("birthdaySong").play();
+
 }
 
 /* Confetti */
